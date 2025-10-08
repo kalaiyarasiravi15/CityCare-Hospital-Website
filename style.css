@@ -1,0 +1,349 @@
+@import url('https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Bebas+Neue&family=Bitcount+Grid+Double:wght@100..900&family=Cal+Sans&family=Dancing+Script:wght@400..700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Manufacturing+Consent&family=Permanent+Marker&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Playwrite+DE+SAS:wght@100..400&family=Poetsen+One&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&family=Story+Script&display=swap');
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+/* Navbar */
+.navbar {
+  position: sticky;
+  top: 0;
+  background: #004c97;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 80px;
+  z-index: 1000;
+}
+
+.navbar .logo {
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.navbar ul {
+  display: flex;
+  list-style: none;
+}
+
+.navbar ul li {
+  margin: 0 20px;
+}
+
+.navbar ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.navbar ul li a:hover,
+.navbar ul li a.active {
+  color: #ffcb05;
+}
+/* Menu icon for mobile */
+.menu-icon {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+/* Mobile nav active */
+.navbar ul.active {
+  display: flex;
+  flex-direction: column;
+  position: absolute;
+  top: 70px;
+  right: 20px;
+  background: #004c97;
+  padding: 20px;
+  border-radius: 10px;
+  width: 200px;
+  z-index: 1000;
+}
+/* Home */
+.home {
+  background: url('https://t3.ftcdn.net/jpg/02/98/00/12/240_F_298001238_dIwzmWmeR4nQ8HxkZvunXvqJnHgjAwVe.jpg') no-repeat center center/cover;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+}
+
+.home-content {
+  background: rgba(0, 0, 0, 0.5);
+  padding: 40px;
+  border-radius: 10px;
+}
+
+.home-content h1 {
+  font-size: 45px;
+  margin-bottom: 15px;
+}
+
+.home-content p {
+  font-size: 18px;
+  margin-bottom: 25px;
+}
+
+.btn {
+  background: #ffcb05;
+  color: #004c97;
+  padding: 12px 25px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #ffd84a;
+}
+
+/* About */
+.about {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 80px;
+  background: #fff;
+}
+
+.about-img img {
+  width: 400px;
+  border-radius: 10px;
+}
+
+.about-text {
+  width: 55%;
+}
+
+.about-text h2 {
+  color: #004c97;
+  margin-bottom: 20px;
+}
+
+/* Doctors */
+.doctors {
+  padding: 80px;
+  background: #f0f8ff;
+  text-align: center;
+}
+
+.doctors h2 {
+  color: #004c97;
+  margin-bottom: 40px;
+}
+
+.doctor-container {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.doctor-card {
+  background: #fff;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  border-radius: 10px;
+  padding: 20px;
+  width: 230px;
+  text-align: center;
+}
+
+.doctor-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+/* Services */
+.services {
+  padding: 80px;
+  text-align: center;
+  background: #fff;
+}
+
+.services h2 {
+  color: #004c97;
+  margin-bottom: 40px;
+}
+
+.service-container {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.service-box {
+  background: #f9f9f9;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  padding: 30px;
+  width: 230px;
+}
+
+.service-box i {
+  font-size: 40px;
+  color: #004c97;
+  margin-bottom: 10px;
+}
+
+/* Contact */
+.contact {
+  padding: 80px;
+  background: #f0f8ff;
+}
+
+.contact h2 {
+  text-align: center;
+  color: #004c97;
+  margin-bottom: 40px;
+}
+
+.contact-container {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.contact-info {
+  width: 40%;
+}
+
+.contact-info p {
+  margin: 10px 0;
+  font-size: 16px;
+}
+
+.contact-form {
+  width: 40%;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.contact-form button {
+  background: #004c97;
+  color: #fff;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-form button:hover {
+  background: #ffcb05;
+  color: #004c97;
+}
+
+/* Footer */
+footer {
+  background: #004c97;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+/* Below 991px: reduce padding, flex wrap */
+@media (max-width: 991px) {
+  .navbar {
+    padding: 15px 40px;
+  }
+  .about {
+    padding: 60px 40px;
+    gap: 30px;
+  }
+
+  .about-img img {
+    width: 300px;
+  }
+
+  .about-text {
+    width: 60%;
+  }
+}
+
+
+
+/* Below 768px: show hamburger, hide normal menu */
+@media (max-width: 768px) {
+  .navbar nav ul {
+    display: none;
+  }
+  .menu-icon {
+    display: block;
+    color: #fff;
+  }
+  .about {
+    flex-direction: column;
+    padding: 50px 20px;
+    text-align: center;
+  }
+
+  .about-img img {
+    width: 100%;
+    max-width: 350px;
+    margin-bottom: 20px;
+  }
+
+  .about-text {
+    width: 100%;
+  }
+}
+
+
+/* Below 567px: stack about section, doctors, services */
+@media (max-width: 567px) {
+  .about {
+    flex-direction: column;
+    padding: 40px 20px;
+  }
+
+  .about-img img {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+
+  .about-text {
+    width: 100%;
+  }
+
+  .doctor-container, .service-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .doctor-card, .service-box {
+    width: 90%;
+  }
+
+  .contact-container {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .contact-info, .contact-form {
+    width: 100%;
+  }
+}

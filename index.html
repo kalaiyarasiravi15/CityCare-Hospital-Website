@@ -1,0 +1,141 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CityCare Hospital</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navbar -->
+<header class="navbar">
+  <div class="logo"><i class="fa-solid fa-hospital"></i> CityCare Hospital</div>
+  <div class="menu-icon" id="menu-icon">
+    <i class="fa fa-bars"></i>
+  </div>
+  <nav>
+    <ul id="nav-links">
+      <li><a href="#home" class="active">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#doctors">Our Doctors</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+  <!-- Home Section -->
+  <section id="home" class="home">
+    <div class="home-content">
+      <h1>Your Health, Our Priority</h1>
+      <p>Providing world-class healthcare with compassion and excellence.</p>
+      <a href="#contact" class="btn">Book Appointment</a>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <div class="about-img">
+      <img src="https://www.hfmmagazine.com/sites/default/files/hfmmagazine/ext/resources/images/2016/October/1116_upfront_microhospital_BSW.jpg" alt="Hospital Image">
+    </div>
+    <div class="about-text">
+      <h2>About Our Hospital</h2>
+      <p>CityCare Hospital is a multi-specialty healthcare provider known for its patient-centric care and advanced treatments. Established in 1995, our hospital has grown into a trusted name in healthcare.</p>
+      <p>We offer services across various specialties including cardiology, orthopedics, neurology, pediatrics, and more. Our team of doctors and medical staff ensures that every patient receives personalized attention and the best possible care.</p>
+      <p>Our facilities include state-of-the-art operation theaters, diagnostic labs, emergency units, and 24/7 ambulance services. All consultations for primary treatment are provided free of cost for the first visit.</p>
+    </div>
+  </section>
+
+  <!-- Doctors Section -->
+  <section id="doctors" class="doctors">
+    <h2>Our Doctors</h2>
+    <div class="doctor-container">
+      <div class="doctor-card">
+        <img src="https://t3.ftcdn.net/jpg/05/85/85/10/360_F_585851080_bl0NqsZWOfoNFBS58Uka2D6BjJidRSo2.jpg" alt="">
+        <h3>Dr. Priya Mehta</h3>
+        <p>Cardiologist - 10 years of experience</p>
+      </div>
+      <div class="doctor-card">
+        <img src="https://img.freepik.com/free-photo/portrait-smiling-male-doctor_171337-1532.jpg" alt="">
+        <h3>Dr. Arjun Patel</h3>
+        <p>Neurologist - 12 years of experience</p>
+      </div>
+      <div class="doctor-card">
+        <img src="https://t4.ftcdn.net/jpg/08/78/49/19/360_F_878491980_oslv4Go5Do77d5WvyJ7duSm4ucmPR7Oa.jpg" alt="">
+        <h3>Dr. Kavya Sharma</h3>
+        <p>Pediatrician - 8 years of experience</p>
+      </div>
+      <div class="doctor-card">
+        <img src="https://content3.jdmagicbox.com/comp/udaipur-rajasthan/c7/9999px294.x294.150804182947.m8c7/catalogue/eros-men-health-clinic-dr-tarun-agarwal-madhuban-udaipur-rajasthan-sexologist-doctors-LRpgGJRowr.jpg" alt="">
+        <h3>Dr. Ramesh Iyer</h3>
+        <p>Orthopedic Surgeon - 15 years of experience</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="services">
+    <h2>Our Services</h2>
+    <div class="service-container">
+      <div class="service-box">
+        <i class="fa-solid fa-heart-pulse"></i>
+        <h3>Cardiology</h3>
+        <p>Advanced heart care and diagnostic facilities for cardiac patients.</p>
+      </div>
+      <div class="service-box">
+        <i class="fa-solid fa-brain"></i>
+        <h3>Neurology</h3>
+        <p>Comprehensive care for brain and nervous system disorders.</p>
+      </div>
+      <div class="service-box">
+        <i class="fa-solid fa-x-ray"></i>
+        <h3>Radiology</h3>
+        <p>Modern imaging equipment for accurate and quick diagnosis.</p>
+      </div>
+      <div class="service-box">
+        <i class="fa-solid fa-user-nurse"></i>
+        <h3>Emergency Care</h3>
+        <p>24/7 emergency unit equipped with skilled staff and modern tools.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <div class="contact-container">
+      <div class="contact-info">
+        <p><i class="fa-solid fa-location-dot"></i> 123 Health Street, Chennai, India</p>
+        <p><i class="fa-solid fa-phone"></i> +91 98765 43210</p>
+        <p><i class="fa-solid fa-envelope"></i> info@citycarehospital.com</p>
+      </div>
+      <div class="contact-form">
+        <form>
+          <input type="text" placeholder="Your Name" required>
+          <input type="email" placeholder="Your Email" required>
+          <textarea placeholder="Your Message" rows="4" required></textarea>
+          <button type="submit">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 CityCare Hospital. All Rights Reserved.</p>
+  </footer>
+  <script>
+    const menuIcon = document.getElementById('menu-icon');
+    const navLinks = document.getElementById('nav-links');
+
+    menuIcon.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+</script>
+
+</body>
+</html>
+
